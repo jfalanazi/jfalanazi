@@ -1,14 +1,3 @@
-### Jaber Alanazi · جابر العنزي
-
-Building small, practical systems for home.
-
-```text
-name:      Jaber Alanazi
-base:      Saudi Arabia
-builds:    home systems, internal tools, small web apps
-languages: [العربية, English]
-```
-
-<p dir="rtl">أبني أنظمة بسيطة تخدم البيت.</p>
-
-[jaber.sa](https://jaber.sa)
+<p align="center">
+  <a href="https://jaber.sa"><img src="header.svg" width="100%" alt="Jaber Alanazi · جابر العنزي — Computer engineer. I build internal systems for myself and small, practical tools for home."></a>
+</p>
